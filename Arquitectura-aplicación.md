@@ -1,3 +1,10 @@
+## Paradigma tecnológico de la aplicación: 
+### Tecnologías utilizadas:
+Dado que se ha primado la mantenibilidad posterior al desarrollo inicial se ha optado por una combinación de tecnologías lo más simple posible. En este caso HTML5 y JavaScript.
+De tal manera que no hay que tener en cuenta cualquier marco tecnológico externo, como podría ser NodeJS, Vue o React.
+### Librerías de desarrollo
+La librería que se ha utilizado para implementar toda la funcionalidad en JavaScript ha sido [OpenLayers](https://openlayers.org/). Que es una librería de código abierto para el desarrollo GIS. Cuenta con una [documentación](https://openlayers.org/doc/) extensa y un conjunto de [ejemplos](https://openlayers.org/en/latest/examples/)
+
 ## Estructura de la aplicación: 
 La raiz de la aplicación tiene este aspecto
 ![image](https://github.com/rmguadalajara/uah-geoportal/assets/131444334/f2733e8b-f23c-419e-8083-7c2a731fe871)
