@@ -1,8 +1,8 @@
 ## Paradigma tecnológico de la aplicación: 
-### Tecnologías utilizadas:
+### 1. Tecnologías utilizadas:
 Dado que se ha primado la mantenibilidad posterior al desarrollo inicial se ha optado por una combinación de tecnologías lo más simple posible. En este caso HTML5 y JavaScript.
 De tal manera que no hay que tener en cuenta cualquier marco tecnológico externo, como podría ser NodeJS, Vue o React.
-### Librerías de desarrollo
+### 2. Librerías de desarrollo
 La librería que se ha utilizado para implementar toda la funcionalidad en JavaScript ha sido [OpenLayers](https://openlayers.org/). Que es una librería de código abierto para el desarrollo GIS. Cuenta con una [documentación](https://openlayers.org/doc/) extensa y un conjunto de [ejemplos](https://openlayers.org/en/latest/examples/)
 
 ## Estructura de la aplicación: 
