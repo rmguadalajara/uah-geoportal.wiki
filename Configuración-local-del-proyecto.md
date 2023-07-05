@@ -18,9 +18,9 @@ En la ruta [path a xampp]/apache/conf en el fichero httpd.conf habrá que añadi
 Alias /geoportal/ [ruta local repo clonado]
 
 <Directory "[ruta local repo clonado]">
-    Options Indexes FollowSymLinks MultiViews
-	AllowOverride All
-	Require local
+      Options Indexes FollowSymLinks MultiViews
+      AllowOverride All
+      Require local
 </Directory>
 ```
 De tal manera al levantar el apache el geoportal estará disponible en la ruta del navegador: http://localhost/geoportal
