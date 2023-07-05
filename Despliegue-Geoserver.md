@@ -26,7 +26,7 @@ Hay que darle permisos de ejecución a los scripts de arranque al propietario de
 ### 8.	Crear un servicio:
 Para que arranque de forma autónoma y desasistida se crea un servicio de ejecución, para hacerlo hay que crear un fichero de arranque, con el comando: ``nano /etc/init.d/geoserver.service`` Con el siguiente contenido:
 
-``Description=GeoServer Service
+````Description=GeoServer Service
 After=network.target
 
 [Service]
@@ -35,13 +35,14 @@ Type=simple
 User=geoserver
 Group=geoserver
 
-Environment="GEOSERVER_HOME=[ruta a la carpeta geoserver] "
+Environment="GEOSERVER_HOME=[ruta a la carpeta geoserver]"
 
 ExecStart=[ruta a la carpeta geoserver]/bin/startup.sh
 ExecStop=[ruta a la carpeta geoserver]/bin/shutdown.sh
 
 [Install]
-WantedBy=multi-user.target``
+WantedBy=multi-user.target
+````
 
 ### 9.	Recarga de servicios:
 Para recargar los servicios disponibles con el comando: systemctl daemon-reload
@@ -51,10 +52,10 @@ Para configurar que se arranque automáticamente el servicio geoserver se hace c
 
 ### 11.	Comprobación de estado: 
 Se puede comprobar el estado de arranque del servicio con los comandos: 
-    * systemctl status geoserver.service (comprobar estado)
-    * systemctl start  geoserver.service (arrancar servicio)
-    * systemctl stop geoserver.service (parar servicio)
-    * systemctl restart geoserver.service (reiniciar servicio)
+*     systemctl status geoserver.service (comprobar estado)
+*     systemctl start  geoserver.service (arrancar servicio)
+*     systemctl stop geoserver.service (parar servicio)
+*     systemctl restart geoserver.service (reiniciar servicio)
 
 Si todo ha ido bien el comando de status debe devolver algo parecido a esto:
 ![image](https://github.com/rmguadalajara/uah-geoportal/assets/131444334/3f63214c-6c0f-4988-8bc4-28ec4cc7a717)
@@ -69,12 +70,19 @@ En caso de no querer publicar el puerto 8080 y haberlo desplegado en una máquin
 
 Sería algo parecido a esto: 
 
-``<VirtualHost *:80>
+````
+<VirtualHost *:80>
+
     ProxyPreserveHost On
+
     ProxyPass        "/geoserver" "http://localhost:8080/geoserver"
+
     ProxyPassReverse "/geoserver" "http://localhost:8080/geoserver"
+
     ServerName hostname.example.com
-</VirtualHost>``
+
+</VirtualHost>
+````
 
 En caso de no querer publicar el puerto 8080 y haber desplegado en la misma máquina que el geoportal. Es el mejor de los casos, en teoría no habría que hacer nada, ya que el geoportal referencia con localhost, y lo encuentra en la misma máquina. 
 
