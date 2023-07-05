@@ -17,6 +17,10 @@ En esta carpeta estarán los ficheros .html donde estará el código que se mues
 *  4.2 Fichero contact.html : Actualmente desatendido. En el futuro debería contener la visualización de los datos de contacto y algún formulario de envío de cuestiones.
 ### 5. Carpeta static: 
 En esta carpeta están todos los ficheros estáticos de la aplicación. Como CSS, javascript, imágenes o kml
+
+![image](https://github.com/rmguadalajara/uah-geoportal/assets/131444334/5bc2b7b5-34fe-466d-916f-4c0354b244cb)
+
+
 * 5.1 Carpeta capas: Aquí estarán todos los ficheros con datos geográficos como pueden ser los kml's:
 * 5.2 Carpeta css: Aquí estarán todos los ficheros css con las reglas de estilo a aplicar a las vistas
 * 5.3 Carpeta js: Aquí estarán todos los ficheros javascript. Estos son los más importantes de la aplicación ya que es donde está todo el código de funcionalidad de la aplicación. A parte de los js referenciados por dependencia se han desarrollado 6 ficheros:
