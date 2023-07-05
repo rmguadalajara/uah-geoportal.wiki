@@ -11,7 +11,8 @@ Es el que contiene la información que se muestra al abrir el repo en GitHub. Es
 ### 4. Carpeta pages: 
 En esta carpeta estarán los ficheros .html donde estará el código que se muestre en la aplicación, dentro de esta carpeta existe el siguiente contenido:
 
-![image](https://github.com/rmguadalajara/uah-geoportal/assets/131444334/39bf039f-3844-4446-8de6-b0868682ae38)
+![image](https://github.com/rmguadalajara/uah-geoportal/assets/131444334/6d0cc44a-f057-482a-946d-2427522ca420)
+
 
 *  4.1 Fichero maps.html : Es el fichero html más importante de la aplicación, tiene todo el código de la vista de los mapas. Tiene la declaración de los elementos visuales en lenguaje hmtl. 
 *  4.2 Fichero contact.html : Actualmente desatendido. En el futuro debería contener la visualización de los datos de contacto y algún formulario de envío de cuestiones.
