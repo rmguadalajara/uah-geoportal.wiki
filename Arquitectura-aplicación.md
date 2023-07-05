@@ -25,6 +25,9 @@ En esta carpeta están todos los ficheros estáticos de la aplicación. Como CSS
 * 5.1 Carpeta capas: Aquí estarán todos los ficheros con datos geográficos como pueden ser los kml's:
 * 5.2 Carpeta css: Aquí estarán todos los ficheros css con las reglas de estilo a aplicar a las vistas
 * 5.3 Carpeta js: Aquí estarán todos los ficheros javascript. Estos son los más importantes de la aplicación ya que es donde está todo el código de funcionalidad de la aplicación. A parte de los js referenciados por dependencia se han desarrollado 6 ficheros:
+
+![image](https://github.com/rmguadalajara/uah-geoportal/assets/131444334/1948ee69-dbcd-4f4a-8fce-ff3d4ba16801)
+
   * 5.3.1 map-controls.js Fichero con funcionalidad de controles como posicionador del ratón, control de escala, barra lateral, zoom.
   * 5.3.2 map-drawing.js Fichero con funcionalidad de dibujo sobre los mapas.
   * 5.3.3 map-layers.js Fichero con funcionalidad de definición y representación de las distintas capas tanto kml como WMS referenciadas ad hoc y sus estilos asociados. También contiene la declaración del mapa.
