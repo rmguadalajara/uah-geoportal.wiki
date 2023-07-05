@@ -1,4 +1,4 @@
-## 1. Estructura de la aplicación: 
+## Estructura de la aplicación: 
 La raiz de la aplicación tiene este aspecto
 ![image](https://github.com/rmguadalajara/uah-geoportal/assets/131444334/f2733e8b-f23c-419e-8083-7c2a731fe871)
 En ella se puede ver:
